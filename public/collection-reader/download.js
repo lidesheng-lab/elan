@@ -1,4 +1,4 @@
-const endpoint = "https://elan-d8gtdxsaw5a7788d2-1507516836.ap-shanghai.app.tcloudbase.com/newsletter";
+const endpoint = "https://elan-api.lidesheng.art/newsletter";
 
 async function readLook(show, index, signal) {
   const url = new URL(endpoint);

@@ -1,7 +1,7 @@
 import { enableMemberPhotoZoom, photoTrigger, enableMobileSwipes } from "./photo-viewer.js";
 import { favoriteControl, publicDetailHref, shareControl, mountTrendDiscussion, renderProfile, renderContests, renderSquare, renderReviewQueue } from "./community.js";
 
-const api = "https://elan-d8gtdxsaw5a7788d2-1507516836.ap-shanghai.app.tcloudbase.com/newsletter";
+const api = "https://elan-api.lidesheng.art/newsletter";
 const storageKey = "elan-member-session";
 const profileKey = "elan-member-view-v1";
 const root = document.getElementById("root");

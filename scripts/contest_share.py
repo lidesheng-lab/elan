@@ -72,7 +72,7 @@ if (/MicroMessenger/i.test(navigator.userAgent)) {{
   sdk.src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js";
   sdk.onload=async()=>{{
     try {{
-      const endpoint="https://elan-d8gtdxsaw5a7788d2-1507516836.ap-shanghai.app.tcloudbase.com/wechat-share";
+      const endpoint="https://elan-api.lidesheng.art/wechat-share";
       const res=await fetch(endpoint+"?url="+encodeURIComponent(location.href.split("#")[0]));
       if(!res.ok)return;
       const config=await res.json();

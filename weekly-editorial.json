@@ -1,62 +1,75 @@
 {
-  "week": "2026-11-23",
+  "week": "2026-11-30",
   "headlines": [
     {
-      "title": "旧金山开幕｜Azzedine Alaïa 怎样用布料塑形",
-      "summary": "11 月 21 日，旧金山荣誉军团博物馆迎来 Alaïa 在美国的首个大型回顾展。展览把他亲自制版、裁剪和试身的作品，与他收藏的 Balenciaga、Vionnet 等设计并置，展至 2027 年 4 月 11 日。",
+      "title": "伦敦揭晓｜Matthieu Blazy 获英国时尚大奖年度设计师",
+      "summary": "11 月 30 日，英国时装协会在伦敦公布获奖名单。Louise Trotter 获英国年度女装设计师奖，Simone Rocha 获英国年度男装设计师奖；关注新锐品牌的读者还可以留意获得 Vanguard 奖的 Conner Ives。",
       "source": {
-        "title": "Azzedine Alaïa 基金会｜Sculpting Fashion 展览说明",
-        "url": "https://fondationazzedinealaia.org/en/expositions/34631/"
+        "title": "完整获奖名单",
+        "url": "https://britishfashioncouncil.co.uk/BFCNews/5118/BRITISH-FASHION-COUNCIL-REVEALS-THE-WINNERS-OF--THE-FASHION-AWARDS-2026"
       }
     },
     {
-      "title": "品牌动向｜Marc by Marc Jacobs 正筹备回归",
-      "summary": "《Vogue》11 月 24 日刊出对原设计团队的口述采访，并报道这条于 2015 年并入主线的副线正计划在 2027 年回归。首个系列的发布日期和产品细节尚未公布。",
+      "title": "罗马秀场｜从工坊读 CHANEL 高级手工坊系列",
+      "summary": "CHANEL 为 2027 高级手工坊系列设置了罗马时间 12 月 2 日晚 8 点的线上发布。看这场秀，可以从 Lesage 的刺绣和 Massaro 的制鞋入手：先看装饰如何落在衣身，再看鞋履怎样接住整套造型。",
       "source": {
-        "title": "Vogue｜Marc by Marc Jacobs 原团队口述史",
-        "url": "https://www.vogue.com/article/marc-by-marc-jacobs-oral-history-2026"
+        "title": "观看系列发布",
+        "url": "https://www.chanel.com/ie/fashion/collection/metiers-art-2027/"
       }
     },
     {
-      "title": "国内截稿提醒｜罗敷杯拖鞋设计 11 月 30 日截止",
-      "summary": "广东鞋业厂商会主办的第四届罗敷杯仍在征稿。做楔形厚底或雕塑鞋底的参赛者，除了画出侧面轮廓，还应在方案中交代重心、重量和行走稳定性，这些都列在该赛道的评审要求中。",
+      "title": "国内截稿提醒｜12 月 10 日截止：梧州宝石饰品 AI 设计大赛",
+      "summary": "专业设计赛道提供两种参赛方向。自由创作的概念组可用三维模型、视频或展板呈现原创方案，无须提交实物；选择企业命题的设计师，则要对准指定宝石和应用场景，例如以彩色宝石为主石设计饰品。",
       "source": {
-        "title": "罗敷杯组委会｜征稿章程、赛道要求与报名入口",
-        "url": "https://dasai.cfw.cn/ds/1337.html"
+        "title": "查看征稿章程",
+        "url": "https://dasai.cfw.cn/ds/1387.html"
       }
     },
     {
-      "title": "国际截稿提醒｜新西兰 iD 新锐设计师奖第二轮即将截止",
-      "summary": "2027 届 iD 国际新锐设计师奖第二轮于 11 月 30 日截止。首轮落选的申请会自动进入第二轮复评；尚未申请的设计师可从主办方公告进入报名。入围者将有机会在但尼丁时装周展示作品。",
+      "title": "国际截稿提醒｜2027 年 1 月 10 日截止：LVMH 青年时装设计师大奖",
+      "summary": "第 14 届接受全球 18 至 40 岁设计师申请，须已创作至少两个女装、男装或无性别成衣系列。大奖提供 40 万欧元及一年辅导。另设的毕业生奖有独立申请通道，截止日期为 2027 年 4 月 4 日。",
       "source": {
-        "title": "iD Dunedin Fashion｜两轮报名日期与参赛说明",
-        "url": "https://www.idfashion.co.nz/news/awards-open"
+        "title": "查看官方申请条件",
+        "url": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition"
       }
     }
   ],
   "trends": [
     {
-      "id": "aw26-shaping-volume-below-the-waist",
-      "category": "silhouette",
-      "date": "2026-11-26",
+      "id": "aw26-warm-accents-against-black",
+      "category": "color",
+      "date": "2026-12-02",
       "season": "2026 秋冬",
       "kind": "已发表系列",
-      "title": "收腰以后，衣服从哪里开始变宽？",
-      "description": "同样用腰带收住上身，Skall Studio 让外套盖过髋骨，长度来自腰下那段平整的前身；Nicklas Skovgaard 在腰带下接一圈短摆，黑布向两侧翻出，窄腰随即衬出髋宽。",
-      "application": "复制同一件齐髋上衣的纸样，保持腰围和总放摆量一致。一版把增量分散到纵向分割线，另一版集中到腰下短摆，再从侧面比较两件样衣最先离开身体的位置。",
-      "palette": [],
+      "title": "深色秋装里，第二处暖色放在哪里？",
+      "description": "Baum und Pferdgarten 的红围巾绕过下巴，垂在灰褐开衫前，黑裙与黑靴把视线留在脸旁。Caro Editions 让金黄上衣与橙红腰饰相接，隔着一段深色裙袜，再用红鞋把目光引回腰间。",
+      "application": "给同一件深色坯衣别上一条暖色领饰，再把同色小布片从腰头移到鞋面。保持领饰宽度一致，每次把鞋面布片折短一半，比较从几步外还能辨认出呼应的最小面积。",
+      "palette": [
+        {
+          "name": "宽裤墨黑",
+          "hex": "#292736"
+        },
+        {
+          "name": "围巾鲜红",
+          "hex": "#EE0E2A"
+        },
+        {
+          "name": "上衣金黄",
+          "hex": "#F5D571"
+        }
+      ],
       "sources": [
         {
-          "title": "ÉLAN｜三套实拍造型与纸样试验",
-          "url": "https://elan.lidesheng.art/trends/aw26-shaping-volume-below-the-waist/"
+          "title": "看三套实拍造型",
+          "url": "https://elan.lidesheng.art/trends/aw26-warm-accents-against-black/"
         },
         {
-          "title": "哥本哈根时装周｜Skall Studio 秋冬图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/skall-studio"
+          "title": "Baum und Pferdgarten · 时装周官方造型图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Baum-und-Pferdgarten"
         },
         {
-          "title": "哥本哈根时装周｜Nicklas Skovgaard 秋冬图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/nicklas-skovgaard"
+          "title": "Caro Editions · 时装周官方造型图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Caro-Editions"
         }
       ]
     }

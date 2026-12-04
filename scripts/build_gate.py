@@ -9,6 +9,7 @@ import shutil
 from urllib.parse import unquote, urlparse
 from zoneinfo import ZoneInfo
 
+from weekly_mail import publish_weekly
 from runway_media import publish_runway_media
 from contest_share import contest_share_pages, trend_share_page, runway_share_pages
 
@@ -445,6 +446,7 @@ if len({row["slug"] for row in catalog}) != len(catalog):
     raise ValueError("Duplicate article slug")
 catalog.sort(key=lambda row: row["date"], reverse=True)
 write_json(OUT / "trend-articles.json", catalog)
+publish_weekly(OUT, edition, headlines, public_articles)
 
 catalog_by_slug = {row["slug"]: row for row in catalog}
 cover_edits = json.loads((ROOT / "home-runway.json").read_text(encoding="utf-8"))

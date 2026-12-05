@@ -126,4 +126,4 @@ def runway_share_pages(out, shows, css, entry_module, share_version):
                 cover.convert("RGB").save(directory / "cover.jpg", quality=88)
             image = f"{SITE}/designers/{slug}/cover.jpg"
         title = f'{show["brand"]} · {show["season"]}'
-        page(out, "designers", slug, title, "秀场", f'{title}系列造型与秀场资料。', image, css, entry_module, share_version)
+        page(out, "designers", slug, title, "秀场", f'{title.removesuffix("系列")}系列造型与秀场资料。', image, css, entry_module, share_version)

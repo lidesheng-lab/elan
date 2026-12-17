@@ -1,87 +1,83 @@
 {
-  "week": "2026-11-30",
+  "week": "2026-12-14",
   "headlines": [
     {
-      "title": "伦敦揭晓｜Matthieu Blazy 获英国时尚大奖年度设计师",
-      "summary": "11 月 30 日，英国时装协会在伦敦公布获奖名单。Louise Trotter 获英国年度女装设计师奖，Simone Rocha 获英国年度男装设计师奖；关注新锐品牌的读者还可以留意获得 Vanguard 奖的 Conner Ives。",
+      "title": "秀场预告｜米兰公布明年一月男装周日程",
+      "summary": "意大利国家时装商会于12月14日公布最终日程。2027/28 秋冬男装周定于1月15日至19日举行，其中1月17日排有 PRONOUNCE 与 Prada 两场发布，分别在米兰当地时间上午10点和下午2点。",
       "source": {
-        "title": "完整获奖名单",
-        "url": "https://britishfashioncouncil.co.uk/BFCNews/5118/BRITISH-FASHION-COUNCIL-REVEALS-THE-WINNERS-OF--THE-FASHION-AWARDS-2026"
+        "title": "看官方日程",
+        "url": "https://www.cameramoda.it/it/milano-moda-uomo/calendario-pdf-ws/210/"
       }
     },
     {
-      "title": "罗马秀场｜从工坊读 CHANEL 高级手工坊系列",
-      "summary": "CHANEL 为 2027 高级手工坊系列设置了罗马时间 12 月 2 日晚 8 点的线上发布。看这场秀，可以从 Lesage 的刺绣和 Massaro 的制鞋入手：先看装饰如何落在衣身，再看鞋履怎样接住整套造型。",
+      "title": "巴黎新展｜一块平布怎样获得体积？",
+      "summary": "12月12日，巴黎加列拉宫开幕的新展把成衣与裁剪工具、图稿和照片放在一起。三百余件展品循着一个制版问题展开：平面的布料经过怎样的裁剪，才会在人体周围形成空间？展期至2027年10月17日。",
       "source": {
-        "title": "观看系列发布",
-        "url": "https://www.chanel.com/ie/fashion/collection/metiers-art-2027/"
+        "title": "看展览介绍",
+        "url": "https://palaisgalliera.paris.fr/en/exhibitions/crafting-volume-embodying-fashion"
       }
     },
     {
-      "title": "国内截稿提醒｜12 月 10 日截止：梧州宝石饰品 AI 设计大赛",
-      "summary": "专业设计赛道提供两种参赛方向。自由创作的概念组可用三维模型、视频或展板呈现原创方案，无须提交实物；选择企业命题的设计师，则要对准指定宝石和应用场景，例如以彩色宝石为主石设计饰品。",
+      "title": "国内截稿提醒｜12月31日截止：《七界梦谭》国风非遗美学设计大赛",
+      "summary": "全国高校学生和青年设计师可选游戏时装或游戏角色赛道。做服装方向的读者可先确定准备转译的非遗工艺，再把它落到角色服装的轮廓、纹样或穿着方式上。",
       "source": {
-        "title": "查看征稿章程",
-        "url": "https://dasai.cfw.cn/ds/1387.html"
+        "title": "读征稿公告",
+        "url": "https://www.qijie.cn/official/qijieShiyi/20260921/27158.html"
       }
     },
     {
-      "title": "国际截稿提醒｜2027 年 1 月 10 日截止：LVMH 青年时装设计师大奖",
-      "summary": "第 14 届接受全球 18 至 40 岁设计师申请，须已创作至少两个女装、男装或无性别成衣系列。大奖提供 40 万欧元及一年辅导。另设的毕业生奖有独立申请通道，截止日期为 2027 年 4 月 4 日。",
+      "title": "国际截稿提醒｜美东1月1日晚9点截止：格林维尔新锐设计师竞赛",
+      "summary": "折合北京时间2027年1月2日上午10点、首尔时间上午11点。报名须交系列计划、个人头像和至少四张以模特或人台展示的过往作品照，申请费50美元。拟展系列须在格林维尔时装周首发。",
       "source": {
-        "title": "查看官方申请条件",
-        "url": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition"
+        "title": "查参赛要求",
+        "url": "https://www.gvlfashionweek.com/copy-of-model-faq-1"
       }
     }
   ],
   "trends": [
     {
-      "id": "aw26-warm-accents-against-black",
+      "id": "ss27-blue-against-warm-neutrals",
+      "date": "2026-12-16",
+      "season": "2027 春夏",
       "category": "color",
-      "date": "2026-12-02",
-      "season": "2026 秋冬",
       "kind": "已发表系列",
-      "title": "深色秋装里，第二处暖色放在哪里？",
-      "description": "Baum und Pferdgarten 的红围巾绕过下巴，垂在灰褐开衫前，黑裙与黑靴把视线留在脸旁。Caro Editions 让金黄上衣与橙红腰饰相接，隔着一段深色裙袜，再用红鞋把目光引回腰间。",
-      "application": "给同一件深色坯衣别上一条暖色领饰，再把同色小布片从腰头移到鞋面。保持领饰宽度一致，每次把鞋面布片折短一半，比较从几步外还能辨认出呼应的最小面积。",
+      "title": "浅蓝配棕色，分界放在腰上还是身侧？",
+      "description": "Gestuz 把浅蓝衬衫收进干邑棕长裤，腰头成了冷暖两色相接的横线。Skall Studio 让蓝条纹从肩头延伸到脚踝，把暖褐色留给髋旁的提篮。一个用裤长给棕色分量，一个只需一小块棕色便保住了长裙的纵线。",
+      "application": "给同一件蓝色长坯衣配一块棕布，先围在腰下，再折窄挂到髋侧。用同一机位拍全身照，比较蓝色从哪一处被截断，再决定腰节拼缝和侧袋的位置。",
       "palette": [
         {
-          "name": "宽裤墨黑",
-          "hex": "#292736"
+          "name": "干邑棕",
+          "hex": "#92522E"
         },
         {
-          "name": "围巾鲜红",
-          "hex": "#EE0E2A"
-        },
-        {
-          "name": "上衣金黄",
-          "hex": "#F5D571"
+          "name": "条纹蓝",
+          "hex": "#76A4DB"
         }
       ],
       "sources": [
         {
-          "title": "看三套实拍造型",
-          "url": "https://elan.lidesheng.art/trends/aw26-warm-accents-against-black/"
+          "title": "读完整分析",
+          "url": "https://elan.lidesheng.art/trends/ss27-blue-against-warm-neutrals/"
         },
         {
-          "title": "Baum und Pferdgarten · 时装周官方造型图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Baum-und-Pferdgarten"
+          "title": "Gestuz 秀场图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Gestuz-SS27"
         },
         {
-          "title": "Caro Editions · 时装周官方造型图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Caro-Editions"
+          "title": "Skall Studio 秀场图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Skall-Studio"
         }
       ],
       "photoNotes": [
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/23920/AW26-Copenhagen-Fashion-Week-Baum-und-Pferdgarten-Runway-2x3-James-Cochrane-4.webp",
-          "title": "Baum und Pferdgarten",
-          "caption": "红围巾贴着下巴，另一端垂到开衫前。黑裙和黑靴连成一片，整身的暖色停在脸旁。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/33887/SS27-Copenhagen-Fashion-Week-Gestuz-Runway-2x3-James-Cochrane-24.webp",
+          "title": "Gestuz",
+          "caption": "浅蓝衬衫在腰头攒出几道褶，干邑棕从腰间一直铺到鞋面。"
         },
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/23640/AW26-Copenhagen-Fashion-Week-Caro-Editions-Runway-2x3-James-Cochrane-5.webp",
-          "title": "Caro Editions",
-          "caption": "金黄上衣接住橙红腰饰，红鞋在深色裙袜下再次出现。两处暖色隔得远，仍能互相呼应。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/33612/SS27-Copenhagen-Fashion-Week-Skall-Studio-Runway-2x3-James-Cochrane-22.webp",
+          "title": "Skall Studio",
+          "caption": "提篮的横编纹靠在髋侧，裙身的蓝色竖条纹一直延伸到脚踝。"
         }
       ]
     }

@@ -73,10 +73,12 @@ def publish_runway_media(root, out, catalog, galleries):
             data["brandLinks"].append(profile)
         if collection:
             data["brandLinks"].append(["官网查看本季系列", collection])
-        if external and external.get("matchedArchive") and not data["brandLinks"]:
+        if external and external.get("sourceGalleryOnly"):
+            data["brandLinks"].append(["查看本季原图集", source])
+        elif external and external.get("matchedArchive") and not data["brandLinks"]:
             data["brandLinks"].append(["查看本季系列", source])
         index.append({**item, "brandLink": data["brandLinks"][-1] if data["brandLinks"] else None})
-        if external and not images:
+        if external and not images and not external.get("sourceGalleryOnly"):
             raise ValueError(f"Missing images for linked collection {slug}")
         if external:
             data["externalCollection"] = external

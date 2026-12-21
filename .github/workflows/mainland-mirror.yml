@@ -1,0 +1,52 @@
+name: Sync public ÉLAN build to mainland mirror
+
+on:
+  workflow_run:
+    workflows: ["Publish ÉLAN"]
+    types: [completed]
+    branches: [main]
+
+concurrency:
+  group: elan-mainland-published-artifact
+  cancel-in-progress: false
+
+jobs:
+  mirror-bundle:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - name: Retrieve only the successful Pages artifact
+        uses: actions/download-artifact@v5
+        with:
+          name: github-pages
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: /tmp/elan-pages
+      - name: Validate public output and publish a checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.event.workflow_run.head_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd /tmp/elan-pages
+          test -s artifact.tar
+          tar -tf artifact.tar > files.txt
+          grep -Eq '^(\./)?index\.html$' files.txt
+          grep -Eq '^(\./)?member-entry\.js$' files.txt
+          grep -Eq '^(\./)?collection-reader/catalog\.json\.sealed$' files.txt
+          if grep -Eq '^(\./)?(data|media|runways)/|^(\./)?collection-reader/(catalog|shows|beauty)\.json$|^(\./)?collection-reader/(galleries|shows|downloads)/.*\.(zip|json)$' files.txt; then
+            echo "Refusing to publish unsealed or private content" >&2
+            exit 1
+          fi
+          gzip -1 -c artifact.tar > elan-pages.tar.gz
+          printf '%s %s %s\n' "$(sha256sum elan-pages.tar.gz | cut -d' ' -f1)" "$(stat -c%s elan-pages.tar.gz)" "$COMMIT" > manifest.txt
+          tag=mainland-pages-mirror
+          if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$COMMIT" --title "ÉLAN mainland mirror (public Pages build)" --notes "Automated mirror of the already published Pages artifact only. Premium archives and downloads remain encrypted; no source, credentials, or private database are included." --prerelease
+          fi
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" elan-pages.tar.gz --clobber
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" manifest.txt --clobber

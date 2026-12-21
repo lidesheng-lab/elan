@@ -25,10 +25,11 @@ jobs:
           run-id: ${{ github.event.workflow_run.id }}
           github-token: ${{ github.token }}
           path: /tmp/elan-pages
-      - name: Validate public output and publish a checksum
+      - name: Validate public output and push to mainland origin
         env:
           GH_TOKEN: ${{ github.token }}
           COMMIT: ${{ github.event.workflow_run.head_sha }}
+          ELAN_DEPLOY_KEY: ${{ secrets.ELAN_MAINLAND_DEPLOY_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -44,6 +45,22 @@ jobs:
           fi
           gzip -1 -c artifact.tar > elan-pages.tar.gz
           printf '%s %s %s\n' "$(sha256sum elan-pages.tar.gz | cut -d' ' -f1)" "$(stat -c%s elan-pages.tar.gz)" "$COMMIT" > manifest.txt
+          # The public release remains a recovery mirror when the restricted
+          # mainland deploy credential has not yet been configured.
+          if [ -n "$ELAN_DEPLOY_KEY" ]; then
+            set +x
+            key="$RUNNER_TEMP/elan-mainland-key"
+            known="$RUNNER_TEMP/elan-mainland-known-hosts"
+            trap 'rm -f "$key" "$known"' EXIT
+            umask 077
+            printf '%s\n' "$ELAN_DEPLOY_KEY" > "$key"
+            printf '%s\n' '120.53.31.245 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKarRAg6xr06IosTLFHCbifp/BI4UADB+ctg6gZGSnmY' > "$known"
+            opts=(-T -o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=30 -o ServerAliveCountMax=5 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$known" -i "$key")
+            ssh "${opts[@]}" elan-deploy@120.53.31.245 ping
+            cat manifest.txt elan-pages.tar.gz | ssh "${opts[@]}" elan-deploy@120.53.31.245 push
+            exit 0
+          fi
+          echo "::warning::Mainland deployment credential is not configured. Publishing recovery mirror only."
           tag=mainland-pages-mirror
           if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$COMMIT" --title "ÉLAN mainland mirror (public Pages build)" --notes "Automated mirror of the already published Pages artifact only. Premium archives and downloads remain encrypted; no source, credentials, or private database are included." --prerelease

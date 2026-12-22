@@ -57,7 +57,27 @@ jobs:
             printf '%s\n' '120.53.31.245 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKarRAg6xr06IosTlFHCbifp/BI4UADB+ctg6gZGSnmY' > "$known"
             opts=(-T -o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=30 -o ServerAliveCountMax=5 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$known" -i "$key")
             ssh "${opts[@]}" elan-deploy@120.53.31.245 ping
-            cat manifest.txt elan-pages.tar.gz | ssh "${opts[@]}" elan-deploy@120.53.31.245 push
+            # 8 MiB independently verified blocks, resumable on workflow re-run.
+            read -r h bytes commit < manifest.txt
+            ssh -n "${opts[@]}" elan-deploy@120.53.31.245 "prepare $h $bytes $commit" > completed-parts.txt
+            grep -qx READY completed-parts.txt
+            split -b 8M -d -a 4 elan-pages.tar.gz part-
+            export key known h
+            upload_part() {
+              local file="$1" idx="${1#part-}" digest attempt
+              digest=$(sha256sum "$file" | cut -d" " -f1)
+              if grep -Fxq "$idx $digest" completed-parts.txt; then
+                echo "Already verified: $idx"; return 0
+              fi
+              for attempt in 1 2 3 4; do
+                if ssh -T -o BatchMode=yes -o ConnectTimeout=30 -o ServerAliveInterval=30 -o ServerAliveCountMax=5 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o "UserKnownHostsFile=$known" -i "$key" elan-deploy@120.53.31.245 "chunk $h $idx $digest" < "$file"; then return 0; fi
+                sleep $((attempt * 10))
+              done
+              return 1
+            }
+            export -f upload_part
+            printf "%s\n" part-* | xargs -r -n 1 -P 12 bash -c 'set -euo pipefail; upload_part "$1"' _
+            ssh -n "${opts[@]}" elan-deploy@120.53.31.245 "finalize $h"
             exit 0
           fi
           echo "::warning::Mainland deployment credential is not configured. Publishing recovery mirror only."

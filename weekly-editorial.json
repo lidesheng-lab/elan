@@ -1,83 +1,124 @@
 {
-  "week": "2026-12-14",
+  "week": "2026-12-21",
   "headlines": [
     {
-      "title": "秀场预告｜米兰公布明年一月男装周日程",
-      "summary": "意大利国家时装商会于12月14日公布最终日程。2027/28 秋冬男装周定于1月15日至19日举行，其中1月17日排有 PRONOUNCE 与 Prada 两场发布，分别在米兰当地时间上午10点和下午2点。",
+      "title": "巴黎男装周预告｜Grace Wales Bonner 的首场爱马仕男装秀定于1月23日",
+      "summary": "12月公布的初步日程将巴黎 2027/28 秋冬男装周排在1月19日至24日。Grace Wales Bonner 接任爱马仕男装创意总监后的首场发布，暂定巴黎当地时间1月23日下午3点举行。",
       "source": {
-        "title": "看官方日程",
-        "url": "https://www.cameramoda.it/it/milano-moda-uomo/calendario-pdf-ws/210/"
+        "title": "看巴黎日程",
+        "url": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here"
       }
     },
     {
-      "title": "巴黎新展｜一块平布怎样获得体积？",
-      "summary": "12月12日，巴黎加列拉宫开幕的新展把成衣与裁剪工具、图稿和照片放在一起。三百余件展品循着一个制版问题展开：平面的布料经过怎样的裁剪，才会在人体周围形成空间？展期至2027年10月17日。",
+      "title": "品牌动态｜开云下调所持 Valentino 股权估值",
+      "summary": "开云12月21日宣布，将在2026年全年合并财报中，就所持 Valentino 的30%股权计提约12亿欧元减值。这笔调整反映在股权的账面价值上，集团现金和净债务均不受影响。",
       "source": {
-        "title": "看展览介绍",
-        "url": "https://palaisgalliera.paris.fr/en/exhibitions/crafting-volume-embodying-fashion"
+        "title": "读集团公告",
+        "url": "https://www.kering.com/en/news/kering-updates-the-valuation-of-its-valentino-investment/"
       }
     },
     {
-      "title": "国内截稿提醒｜12月31日截止：《七界梦谭》国风非遗美学设计大赛",
-      "summary": "全国高校学生和青年设计师可选游戏时装或游戏角色赛道。做服装方向的读者可先确定准备转译的非遗工艺，再把它落到角色服装的轮廓、纹样或穿着方式上。",
+      "title": "国内报名提醒｜12月31日截止：《七界梦谭》游戏时装征集",
+      "summary": "“与子同袍·百艺风华”国风非遗美学设计大赛进入报名最后一周。全国高校学生与青年设计师均可参加，服装作品可投游戏时装赛道，角色整体设计另设赛道。",
       "source": {
-        "title": "读征稿公告",
+        "title": "查报名公告",
         "url": "https://www.qijie.cn/official/qijieShiyi/20260921/27158.html"
       }
     },
     {
-      "title": "国际截稿提醒｜美东1月1日晚9点截止：格林维尔新锐设计师竞赛",
-      "summary": "折合北京时间2027年1月2日上午10点、首尔时间上午11点。报名须交系列计划、个人头像和至少四张以模特或人台展示的过往作品照，申请费50美元。拟展系列须在格林维尔时装周首发。",
+      "title": "国际截稿提醒｜1月10日截止：第十四届 LVMH 青年设计师大奖",
+      "summary": "主奖报名截至2027年1月10日，面向全球18至40岁的设计师。申请人须已创作至少两个成衣系列，女装、男装和无性别成衣均可申报。",
       "source": {
-        "title": "查参赛要求",
-        "url": "https://www.gvlfashionweek.com/copy-of-model-faq-1"
+        "title": "查申请条件",
+        "url": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition"
       }
     }
   ],
   "trends": [
     {
-      "id": "ss27-blue-against-warm-neutrals",
-      "date": "2026-12-16",
+      "date": "2026-12-22",
       "season": "2027 春夏",
       "category": "color",
+      "id": "ss27-dark-accents-at-the-neck",
       "kind": "已发表系列",
-      "title": "浅蓝配棕色，分界放在腰上还是身侧？",
-      "description": "Gestuz 把浅蓝衬衫收进干邑棕长裤，腰头成了冷暖两色相接的横线。Skall Studio 让蓝条纹从肩头延伸到脚踝，把暖褐色留给髋旁的提篮。一个用裤长给棕色分量，一个只需一小块棕色便保住了长裙的纵线。",
-      "application": "给同一件蓝色长坯衣配一块棕布，先围在腰下，再折窄挂到髋侧。用同一机位拍全身照，比较蓝色从哪一处被截断，再决定腰节拼缝和侧袋的位置。",
+      "title": "同在领口落一笔深色，肩线有了两种读法",
+      "description": "The Garment 把蓝灰针织衫披在浅蓝衬衫上，色差沿两肩铺开，两只袖子在胸前打结，又把视线带回中间。Herskind 把黑色集中在驼色夹克的一侧领口，肩头依然是一片浅驼，视线却先落在偏离中心的那一点。",
+      "application": "在同一件浅色坯衣上试两次：先用一条深色针织布横搭双肩，再把它收拢，别在一侧领尖。拍下两次正面全身照，比较肩部显宽的程度与第一眼的落点。",
       "palette": [
         {
-          "name": "干邑棕",
-          "hex": "#92522E"
+          "name": "披肩蓝灰",
+          "hex": "#6F809C"
         },
         {
-          "name": "条纹蓝",
-          "hex": "#76A4DB"
+          "name": "夹克浅驼",
+          "hex": "#C49C7B"
+        },
+        {
+          "name": "领饰墨黑",
+          "hex": "#131111"
         }
       ],
       "sources": [
         {
           "title": "读完整分析",
-          "url": "https://elan.lidesheng.art/trends/ss27-blue-against-warm-neutrals/"
+          "url": "https://elan.lidesheng.art/trends/ss27-dark-accents-at-the-neck/"
         },
         {
-          "title": "Gestuz 秀场图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Gestuz-SS27"
+          "title": "The Garment 图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/The-Garment-SS27"
         },
         {
-          "title": "Skall Studio 秀场图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Skall-Studio"
+          "title": "Herskind 图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Herskind-SS27"
         }
       ],
       "photoNotes": [
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/33887/SS27-Copenhagen-Fashion-Week-Gestuz-Runway-2x3-James-Cochrane-24.webp",
-          "title": "Gestuz",
-          "caption": "浅蓝衬衫在腰头攒出几道褶，干邑棕从腰间一直铺到鞋面。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/34271/SS27-Copenhagen-Fashion-Week-The-Garment-Runway-2x3-James-Cochrane-10_2026-08-05-130237_ofuy.webp",
+          "title": "The Garment",
+          "caption": "蓝灰针织横披双肩，袖结落在浅蓝衬衫的门襟前。"
         },
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/33612/SS27-Copenhagen-Fashion-Week-Skall-Studio-Runway-2x3-James-Cochrane-22.webp",
-          "title": "Skall Studio",
-          "caption": "提篮的横编纹靠在髋侧，裙身的蓝色竖条纹一直延伸到脚踝。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/34130/SS27-Copenhagen-Fashion-Week-Herskind-Runway-2x3-James-Cochrane-14.webp",
+          "title": "Herskind",
+          "caption": "蓬松的黑色领饰偏在一侧，衬得驼色夹克的肩头格外清楚。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "season": "2026 秋冬",
+      "category": "fabric",
+      "id": "aw26-how-shine-traces-ease",
+      "kind": "已发表系列",
+      "title": "从长外套到短裙，亮面怎样显出松量？",
+      "description": "Rave Review 的深绿外套从髋侧垂下几道长褶，亮处顺着衣长往下走，让人看见衣摆与双腿之间的余地。Nicklas Skovgaard 把紫色裙摆提到大腿，反光在腰腹的几道斜褶间折返。相似的光泽，一处拉长了轮廓，一处让贴近身体的起伏更明显。",
+      "application": "用同一块带光泽的试样布做两件半身坯样，一件让侧腰余量自然垂下，另一件把同量余布斜向别在髋侧。在相同的侧光下看褶线落到哪里，再定收褶点。",
+      "palette": [],
+      "sources": [
+        {
+          "title": "读完整分析",
+          "url": "https://elan.lidesheng.art/trends/aw26-how-shine-traces-ease/"
+        },
+        {
+          "title": "Rave Review 图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/rave-review"
+        },
+        {
+          "title": "Nicklas Skovgaard 图集",
+          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/nicklas-skovgaard"
+        }
+      ],
+      "photoNotes": [
+        {
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/24047/AW26-Copenhagen-Fashion-Week-Rave-Review-Runway-2x3-James-Cochrane-7.webp",
+          "title": "Rave Review",
+          "caption": "深绿外套在髋旁留出宽度，袋口下的长褶一直垂向下摆。"
+        },
+        {
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/24188/AW26-Copenhagen-Fashion-Week-Runway-Nicklas-Skovgaard-2x3-James-Cochrane-16.webp",
+          "title": "Nicklas Skovgaard",
+          "caption": "紫色短裙在腰腹收出短斜褶，亮线在几道褶脊间转向。"
         }
       ]
     }

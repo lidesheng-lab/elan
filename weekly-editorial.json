@@ -1,124 +1,120 @@
 {
-  "week": "2026-12-21",
+  "week": "2026-12-28",
   "headlines": [
     {
-      "title": "巴黎男装周预告｜Grace Wales Bonner 的首场爱马仕男装秀定于1月23日",
-      "summary": "12月公布的初步日程将巴黎 2027/28 秋冬男装周排在1月19日至24日。Grace Wales Bonner 接任爱马仕男装创意总监后的首场发布，暂定巴黎当地时间1月23日下午3点举行。",
+      "title": "品牌动态｜Isabel Marant 创始人重新执掌系列设计",
+      "summary": "12月29日，Isabel Marant 宣布艺术总监 Kim Bekker 离任，创始人 Isabel Marant 将重新负责系列设计与品牌创意方向。Bekker 于2021年回归品牌，曾统筹女装、男装与配饰。",
       "source": {
-        "title": "看巴黎日程",
-        "url": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here"
+        "title": "读品牌人事报道",
+        "url": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant"
       }
     },
     {
-      "title": "品牌动态｜开云下调所持 Valentino 股权估值",
-      "summary": "开云12月21日宣布，将在2026年全年合并财报中，就所持 Valentino 的30%股权计提约12亿欧元减值。这笔调整反映在股权的账面价值上，集团现金和净债务均不受影响。",
+      "title": "巴黎高定预告｜爱马仕首个高级定制系列排在1月27日",
+      "summary": "女装艺术总监 Nadège Vanhée 将带来爱马仕首个高级定制系列。法国高级定制和时装联合会的日程列为巴黎当地时间2027年1月27日19:30，邀请制发布。",
       "source": {
-        "title": "读集团公告",
-        "url": "https://www.kering.com/en/news/kering-updates-the-valuation-of-its-valentino-investment/"
+        "title": "看官方日程",
+        "url": "https://www.fhcm.paris/en/house/hermes"
       }
     },
     {
-      "title": "国内报名提醒｜12月31日截止：《七界梦谭》游戏时装征集",
-      "summary": "“与子同袍·百艺风华”国风非遗美学设计大赛进入报名最后一周。全国高校学生与青年设计师均可参加，服装作品可投游戏时装赛道，角色整体设计另设赛道。",
+      "title": "香港赛事延期｜1月14日截止：Design-A-Bag 手袋设计赛",
+      "summary": "主办方已将截稿延至2027年1月14日23:59（北京时间）。本届以 Crafting Wonder 为题，要求使用真皮，可搭配其他材料；提交多个设计时，每件须单独填写表格。",
       "source": {
-        "title": "查报名公告",
-        "url": "https://www.qijie.cn/official/qijieShiyi/20260921/27158.html"
+        "title": "看延期公告",
+        "url": "https://www.designaccess-fa.com/submission-requirement_sc/"
       }
     },
     {
-      "title": "国际截稿提醒｜1月10日截止：第十四届 LVMH 青年设计师大奖",
-      "summary": "主奖报名截至2027年1月10日，面向全球18至40岁的设计师。申请人须已创作至少两个成衣系列，女装、男装和无性别成衣均可申报。",
+      "title": "国际截稿提醒｜1月10日截止：捷克 Dotek 学生系列征集",
+      "summary": "第十五届 Dotek 接受国际学生免费申请。围绕 ECHO 提交5至7套造型，入选系列计划于2027年3月在兹林展演；每位入选设计师还须捐出一件服装用于慈善拍卖。",
       "source": {
-        "title": "查申请条件",
-        "url": "https://www.lvmh.com/en/news-lvmh/lvmh-prize-opens-applications-for-its-14th-edition"
+        "title": "查征稿章程",
+        "url": "https://fashioneventdotek.cz/en/open-call-en/"
       }
     }
   ],
   "trends": [
     {
-      "date": "2026-12-22",
-      "season": "2027 春夏",
+      "date": "2026-12-30",
+      "season": "2026 秋冬",
       "category": "color",
-      "id": "ss27-dark-accents-at-the-neck",
+      "id": "aw26-patterned-hem-colour",
       "kind": "已发表系列",
-      "title": "同在领口落一笔深色，肩线有了两种读法",
-      "description": "The Garment 把蓝灰针织衫披在浅蓝衬衫上，色差沿两肩铺开，两只袖子在胸前打结，又把视线带回中间。Herskind 把黑色集中在驼色夹克的一侧领口，肩头依然是一片浅驼，视线却先落在偏离中心的那一点。",
-      "application": "在同一件浅色坯衣上试两次：先用一条深色针织布横搭双肩，再把它收拢，别在一侧领尖。拍下两次正面全身照，比较肩部显宽的程度与第一眼的落点。",
+      "title": "裙摆停在哪儿，取决于最后一笔颜色",
+      "description": "Péro 的浅色花瓣伸出深蓝裙底，裙长随着花缘高低起伏。Rave Review 在浅花裙和浅袜之间留一线深褐，让原本容易连成一片的两块浅色各有边界。",
+      "application": "在同一张裙片纸样上描出花位，一份让花瓣越过底边，另一份在底边下露一厘米深色。配同一双浅袜，比较视觉上的裙长。",
       "palette": [
         {
-          "name": "披肩蓝灰",
-          "hex": "#6F809C"
+          "name": "裙脚花白",
+          "hex": "#E9DEDB"
         },
         {
-          "name": "夹克浅驼",
-          "hex": "#C49C7B"
-        },
-        {
-          "name": "领饰墨黑",
-          "hex": "#131111"
+          "name": "裙缘深褐",
+          "hex": "#402F25"
         }
       ],
       "sources": [
         {
           "title": "读完整分析",
-          "url": "https://elan.lidesheng.art/trends/ss27-dark-accents-at-the-neck/"
+          "url": "https://elan.lidesheng.art/trends/aw26-patterned-hem-colour/"
         },
         {
-          "title": "The Garment 图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/The-Garment-SS27"
+          "title": "Péro 原图",
+          "url": "https://www.bollywoodhungama.com/news/parties-and-events/photos-aneet-padda-walks-lakme-fashion-week-2026/photos-aneet-padda-walks-for-lakme-fashion-week-2026-6/"
         },
         {
-          "title": "Herskind 图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/Herskind-SS27"
+          "title": "Rave Review 原图",
+          "url": "https://copenhagenfashionweek.com/brand/rave-review"
         }
       ],
       "photoNotes": [
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/34271/SS27-Copenhagen-Fashion-Week-The-Garment-Runway-2x3-James-Cochrane-10_2026-08-05-130237_ofuy.webp",
-          "title": "The Garment",
-          "caption": "蓝灰针织横披双肩，袖结落在浅蓝衬衫的门襟前。"
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Aneet_Padda_walking_for_P%C3%A9ro_by_Aneeth_Arora_at_Lakm%C3%A9_Fashion_Week,_March_2026.jpg",
+          "title": "Péro",
+          "caption": "蓝白短裙的花瓣错落越过深底，裙缘在膝上有了几个不同的落点。"
         },
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/34130/SS27-Copenhagen-Fashion-Week-Herskind-Runway-2x3-James-Cochrane-14.webp",
-          "title": "Herskind",
-          "caption": "蓬松的黑色领饰偏在一侧，衬得驼色夹克的肩头格外清楚。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/24062/AW26-Copenhagen-Fashion-Week-Rave-Review-Runway-2x3-James-Cochrane-28.webp",
+          "title": "Rave Review",
+          "caption": "深褐色从浅花裙下露出一线，把裙摆和浅袜分开。"
         }
       ]
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-31",
       "season": "2026 秋冬",
       "category": "fabric",
-      "id": "aw26-how-shine-traces-ease",
+      "id": "aw26-black-surfaces-and-seam-lines",
       "kind": "已发表系列",
-      "title": "从长外套到短裙，亮面怎样显出松量？",
-      "description": "Rave Review 的深绿外套从髋侧垂下几道长褶，亮处顺着衣长往下走，让人看见衣摆与双腿之间的余地。Nicklas Skovgaard 把紫色裙摆提到大腿，反光在腰腹的几道斜褶间折返。相似的光泽，一处拉长了轮廓，一处让贴近身体的起伏更明显。",
-      "application": "用同一块带光泽的试样布做两件半身坯样，一件让侧腰余量自然垂下，另一件把同量余布斜向别在髋侧。在相同的侧光下看褶线落到哪里，再定收褶点。",
+      "title": "同是黑衣，斜褶和绒面把目光带向哪里？",
+      "description": "Gestuz 的窄裙在髋部折出斜光，上下两段蓬松绒面衬出中间的贴身轮廓。The Garment 让细密起伏从高领延伸到小腿，整件长衣的肩角和袖口反而先被看见。",
+      "application": "用同一张带斜分割的半裙前片裁两块样布，一块用光面料，一块用短绒。在相同侧光下观察，决定哪一块需要加明线。",
       "palette": [],
       "sources": [
         {
           "title": "读完整分析",
-          "url": "https://elan.lidesheng.art/trends/aw26-how-shine-traces-ease/"
+          "url": "https://elan.lidesheng.art/trends/aw26-black-surfaces-and-seam-lines/"
         },
         {
-          "title": "Rave Review 图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/rave-review"
+          "title": "Gestuz 原图",
+          "url": "https://copenhagenfashionweek.com/brand/gestuz"
         },
         {
-          "title": "Nicklas Skovgaard 图集",
-          "url": "https://cphfw.presscloud.com/digitalshowroom/#/gallery/nicklas-skovgaard"
+          "title": "The Garment 原图",
+          "url": "https://copenhagenfashionweek.com/brand/the-garment"
         }
       ],
       "photoNotes": [
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/24047/AW26-Copenhagen-Fashion-Week-Rave-Review-Runway-2x3-James-Cochrane-7.webp",
-          "title": "Rave Review",
-          "caption": "深绿外套在髋旁留出宽度，袋口下的长褶一直垂向下摆。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/23787/AW26-Copenhagen-Fashion-Week-Gestuz-Runway-2x3-James-Cochrane-10.webp",
+          "title": "Gestuz",
+          "caption": "腰带下的绒面上衣与膝上的绒边之间，裙身的反光沿斜褶穿过髋腿。"
         },
         {
-          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/24188/AW26-Copenhagen-Fashion-Week-Runway-Nicklas-Skovgaard-2x3-James-Cochrane-16.webp",
-          "title": "Nicklas Skovgaard",
-          "caption": "紫色短裙在腰腹收出短斜褶，亮线在几道褶脊间转向。"
+          "url": "https://assets.copenhagenfashionweek.com/_800xAUTO_crop_center-center_none/23726/AW26-Copenhagen-Fashion-Week-The-Garment-Runway-2x3-James-Cochrane-16.webp",
+          "title": "The Garment",
+          "caption": "黑色绒面长衣从高领连到小腿，袖口露出的平滑手套使手臂的终点清晰起来。"
         }
       ]
     }
